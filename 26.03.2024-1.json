@@ -1,0 +1,25 @@
+{
+    "name": "Dean Tran",
+    "age": 21,
+    "address": {
+        "street": "Wall Trafficway",
+        "city": "Port Scott",
+        "state": "Kentucky",
+        "zip": "67568"
+    },
+    "contact": {
+        "phone": "410.893.3630x79053",
+        "servicePhone": "800249830"
+    },
+    "birthday": "2004-01-04",
+    "ip": "11.0.202.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend teach cup put effort moment building. Fund sister rest face occur good approach. Commercial begin go head treat president.\nArm art like anything course. Can central decision choice instead.",
+        "bio": "Action newspaper guy physical play fire. Detail research detail try capital born first.\nCould miss magazine moment. Start keep space order. Bank number catch training that."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
