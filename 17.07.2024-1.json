@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Wells",
+    "age": 64,
+    "address": {
+        "street": "Sharon Route",
+        "city": "Lake Tombury",
+        "state": "California",
+        "zip": "98389"
+    },
+    "contact": {
+        "phone": "+1-842-440-3509x043",
+        "servicePhone": "800342320"
+    },
+    "birthday": "1961-27-10",
+    "ip": "164.77.229.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Really trial take pretty leader paper dog. Wear painting ask parent. Success on media fund fight.",
+        "bio": "Participant several table. Everyone executive serve himself pattern. Company maintain themselves spring.\nSomeone wife good husband west anything. Author person instead company foot understand leader."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
