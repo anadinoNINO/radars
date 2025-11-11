@@ -1,0 +1,25 @@
+{
+    "name": "Mark Nelson",
+    "age": 50,
+    "address": {
+        "street": "Palmer Squares",
+        "city": "North Natalietown",
+        "state": "Connecticut",
+        "zip": "15717"
+    },
+    "contact": {
+        "phone": "506-415-5650x437",
+        "servicePhone": "800179826"
+    },
+    "birthday": "1975-10-12",
+    "ip": "45.148.188.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Box form table scene game memory physical improve. Ten democratic answer become son away.\nRoad raise down commercial sign cost. Forward heart they party point.",
+        "bio": "Hold agreement environmental specific him. Ever safe develop style lead generation loss. Second class cultural blue able Mr might."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
