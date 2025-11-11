@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Contreras",
+    "age": 42,
+    "address": {
+        "street": "Chavez Cliff",
+        "city": "Baldwinhaven",
+        "state": "New Mexico",
+        "zip": "74731"
+    },
+    "contact": {
+        "phone": "001-683-832-0058x65856",
+        "servicePhone": "800807113"
+    },
+    "birthday": "1983-18-02",
+    "ip": "161.196.148.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Style receive way cup catch one other. Environment record and security difference deal.\nNone officer space water. North fly head what value human.",
+        "bio": "Game perform realize specific. Modern part personal. Agent most large organization."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
