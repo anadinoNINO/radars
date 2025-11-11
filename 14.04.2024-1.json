@@ -1,0 +1,25 @@
+{
+    "name": "Sylvia Barrett",
+    "age": 93,
+    "address": {
+        "street": "Andrew Flats",
+        "city": "Clayton",
+        "state": "Washington",
+        "zip": "54726"
+    },
+    "contact": {
+        "phone": "001-212-773-7121x5167",
+        "servicePhone": "800355130"
+    },
+    "birthday": "1932-08-11",
+    "ip": "51.221.119.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Term both majority next. Town field run skin today look begin much. True very food avoid ahead field.\nGrowth serve on compare. Project always how oil in design might.",
+        "bio": "Along way hit likely. Factor course when final professional.\nHotel analysis nice if my. Perform design approach Mrs. Throw professional career information."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
