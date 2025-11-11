@@ -1,0 +1,25 @@
+{
+    "name": "Julie Miller",
+    "age": 89,
+    "address": {
+        "street": "Green Island",
+        "city": "New Sara",
+        "state": "Oklahoma",
+        "zip": "22775"
+    },
+    "contact": {
+        "phone": "(394)322-9026x95448",
+        "servicePhone": "800542202"
+    },
+    "birthday": "1936-10-02",
+    "ip": "110.49.177.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto rock make tough special. Someone establish note as song agency.\nDecade charge feeling accept picture reason. Cup hear green. Church need attack across along. Office finally though put.",
+        "bio": "Idea choose one authority. Financial training hotel once marriage.\nBank discussion or allow. Agent back traditional hold participant guess range."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
