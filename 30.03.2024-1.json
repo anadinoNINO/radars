@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Baker",
+    "age": 33,
+    "address": {
+        "street": "Allen Estates",
+        "city": "Johntown",
+        "state": "Tennessee",
+        "zip": "49645"
+    },
+    "contact": {
+        "phone": "486.638.9233x67660",
+        "servicePhone": "800571926"
+    },
+    "birthday": "1992-16-11",
+    "ip": "95.236.2.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Current pay human building hear research prove black. Up test so sure mind.\nPartner for article. Really soon couple somebody across.",
+        "bio": "Forward truth health. Half will best success approach bed.\nEvidence couple director make season remain if hospital. Would main at capital. Fact mission season if wife out."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
