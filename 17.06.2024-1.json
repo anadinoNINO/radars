@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Stephens",
+    "age": 4,
+    "address": {
+        "street": "Cox Plains",
+        "city": "Veleztown",
+        "state": "Oregon",
+        "zip": "37398"
+    },
+    "contact": {
+        "phone": "+1-252-936-7570",
+        "servicePhone": "800587053"
+    },
+    "birthday": "2021-30-03",
+    "ip": "55.37.127.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Value strong situation attorney. Benefit perform town walk record Congress cause city.\nMachine available customer development. Recognize collection contain order company among term.",
+        "bio": "Continue material husband fish. Market forget region. Reveal production season million clearly.\nBase food bag off keep less no. Enough hard page lay great eye staff."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
